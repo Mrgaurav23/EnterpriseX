@@ -1,4 +1,4 @@
-# EnterpriseX — Frontend + Backend CRUD Demo
+# EnterpriseX
 
 A simplified educational ERP application based on the core modules in the EnterpriseX assignment PDF.
 
