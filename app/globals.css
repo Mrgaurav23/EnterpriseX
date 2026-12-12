@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #f5f7fb; color: #172033; font-family: Arial, Helvetica, sans-serif; }
+button, input, select { font: inherit; }
+.sidebar { width: 248px; background: #111827; color: #d1d5db; min-height: 100vh; }
+.nav-item { display:flex; align-items:center; gap:12px; width:100%; padding:10px 12px; border-radius:9px; text-align:left; font-size:14px; transition:.15s; }
+.nav-item:hover { background:#263244; color:white; }
+.nav-item.active { background:#2563eb; color:white; }
+.panel { background:white; border:1px solid #e8edf4; border-radius:14px; box-shadow:0 2px 8px rgba(15,23,42,.025); }
+.field { width:100%; border:1px solid #dce3ed; border-radius:9px; padding:10px 12px; outline:none; background:white; }
+.field:focus { border-color:#3b82f6; box-shadow:0 0 0 3px rgba(59,130,246,.1); }
+.btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; border-radius:9px; padding:9px 13px; font-size:13px; font-weight:600; }
+.btn-primary { background:#2563eb; color:white; }
+.btn-primary:hover { background:#1d4ed8; }
+.btn-light { background:#f1f5f9; color:#334155; }
+.btn-danger { background:#fff1f2; color:#be123c; }
+.table-head { color:#64748b; font-size:11px; text-transform:uppercase; letter-spacing:.06em; }
